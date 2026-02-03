@@ -9,8 +9,8 @@ from telegram.ext import Application, CommandHandler, ContextTypes, MessageHandl
 
 # --- КОНФИГУРАЦИЯ ---
 # Замени TOKEN на свой. ADMIN_IDS — это список ID (твой и друга)
-TOKEN = "ВАШ_ТОКЕН_ОТ_BOTFATHER"
-ADMIN_IDS = [123456789, 987654321] 
+TOKEN = "8547134362:AAHkENlUNM3MBYJwqFNCv0-CoEXbl_2ONEM"
+ADMIN_IDS = [8019907955, 8391682882] 
 
 # Данные Pterodactyl API (Alkad)
 PTERO_URL = "https://panel.alkad.org"
@@ -77,4 +77,5 @@ async def handle_document(update: Update, context: ContextTypes.DEFAULT_TYPE):
         file = await doc.get_file()
         f_bytes = await file.download_as_bytearray()
         
+
         url = f"{PTERO_URL}/api/client/servers/{SERVER_ID}/files/write?file=%2Foxide
